@@ -1,4 +1,4 @@
-# Sistema de Postagens - Backend (Frontend em desenvolvimento)
+# Sistema de Postagens - Backend
 
 Backend em **Node.js**, **Express** e **Sequelize**, permitindo criar, listar e deletar postagens (notas).
 
